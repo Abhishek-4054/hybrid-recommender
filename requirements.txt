@@ -1,0 +1,19 @@
+# Hybrid Recommender System — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML
+scikit-learn>=1.2.0
+mlxtend>=0.22.0          # FP-Growth for Market Basket Analysis
+numpy>=1.23.0
+pandas>=1.5.0
+
+# AWS
+boto3>=1.26.0
+sagemaker>=2.150.0
+
+# Visualization (for notebooks)
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0

@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Models (large files, regenerate locally)
+models/
+*.tar.gz
+*.pkl
+
+# Generated data (regenerate with script)
+data/users.csv
+data/products.csv
+data/transactions.csv
+data/user_features.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
